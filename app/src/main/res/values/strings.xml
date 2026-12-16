@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">GlyphWilds</string>
+    <string name="app_subtitle">Angband-Inspired Sandbox Roguelike</string>
+    <string name="offline_badge">100% Offline • On-Device Only</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Visual and control settings</string>
+    <string name="cd_map_canvas">ASCII world and dungeon map</string>
+    <string name="cd_dpad_up">Move North</string>
+    <string name="cd_dpad_down">Move South</string>
+    <string name="cd_dpad_left">Move West</string>
+    <string name="cd_dpad_right">Move East</string>
+    <string name="cd_wait_turn">Wait one turn</string>
+</resources>

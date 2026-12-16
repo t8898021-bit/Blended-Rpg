@@ -1,0 +1,6 @@
+{
+  "name": "GlyphWilds",
+  "description": "Offline Angband-inspired procedural roguelike RPG with ASCII tile presets, FF7-style leveling crystals, Morrowind-style crafting and enchanting, creature taming, plus Voidloop and Meridian Guild side games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
